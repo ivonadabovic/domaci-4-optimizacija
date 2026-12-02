@@ -73,11 +73,19 @@ Ovi rezultati predstavljaju konkretno mjerenje u Google Colab okruzenju. Dask ne
 
 ### Ubrzanje optimizovanih funkcija
 
-![Ubrzanje](rezultati/ubrzanje.png)
+[Ubrzanje](ubrzanje.png)
+
+![Grafikon ubrzanja](ubrzanje.png)
 
 ### Poredjenje vremena na velikom skupu
 
-![Poredjenje](rezultati/poredjenje_dask.png)
+[Poredjenje](poredjenje_dask.png)
+
+![Poredjenje vremena izvrsavanja](poredjenje_dask.png)
+
+### Tabelarni rezultati
+
+[Preuzmi rezultate mjerenja](mjerenja.csv)
 
 ## 7. Zakljucak
 
