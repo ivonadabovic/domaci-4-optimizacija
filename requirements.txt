@@ -1,0 +1,5 @@
+numpy
+numba
+dask[array]
+matplotlib
+pandas

@@ -1,0 +1,7 @@
+Metoda,Broj_piksela,Vrijeme_u_sekundama
+Python,1000000,0.546081
+NumPy,1000000,0.030724
+Numba,1000000,0.026179
+NumPy,16000000,0.505167
+Numba,16000000,0.49934
+Dask,16000000,0.441144
