@@ -120,7 +120,34 @@ Komande i pozivi:
 - np.testing.assert_allclose()
 - plt.savefig()
 
-## 9. Pokretanje projekta
+
+## 9. Dokumentovanje rada sa AI
+
+Tokom izrade domaćeg zadatka korišćen je ChatGPT kao pomoćni alat za razumijevanje koncepata, planiranje implementacije, provjeru koda i dokumentovanje rezultata.
+
+AI je korišćen za:
+- Razumijevanje profilisanja i identifikaciju potencijalnog uskog grla.
+- Objašnjenje i poređenje Python, NumPy i Numba implementacija.
+- Pomoć pri implementaciji Dask obrade pomoću blokova.
+- Objašnjenje mjerenja vremena i izračunavanje ubrzanja.
+- Provjeru ispravnosti rezultata i korišćenja `assert_allclose`.
+- Strukturiranje README dokumentacije i prikazivanje rezultata.
+
+### Primjeri upita korišćenih tokom rada
+
+Sljedeći upiti predstavljaju sažetak zahtjeva upućenih AI alatu tokom izrade projekta:
+
+1. Kako da profilisem Python funkciju pomoću cProfile i identifikujem usko grlo?
+2. Kako da optimizujem obradu matrice piksela koristeći NumPy vektorizaciju i Numba JIT?
+3. Kako da izmjerim vrijeme izvršavanja pomoću timeit i izračunam ubrzanje u odnosu na početnu implementaciju?
+4. Kako da primijenim Dask na veću matricu i podijelim je na manje blokove?
+5. Kako da provjerim da li optimizovane implementacije daju iste rezultate kao početna funkcija?
+6. Kako da prikažem rezultate mjerenja tabelarno i grafički?
+
+AI je korišćen kao pomoć u razvoju i razumijevanju rješenja. Kod je izvršavan i testiran u Google Colab okruženju, a prikazana vremena predstavljaju rezultate stvarnih mjerenja.
+
+
+## 10. Pokretanje projekta
 
 Instalacija biblioteka:
 
